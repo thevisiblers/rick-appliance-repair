@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<!--
+  Rick Appliance Repair. HTML, CSS and JS in this one file.
+  BEFORE LAUNCH: set FORM_ENDPOINT (script at bottom), add a privacy policy, use your own photos.
+
+  SEO files to place beside this one:
+  /robots.txt
+      User-agent: *
+      Allow: /
+      Sitemap: https://www.rickappliancesrepair.ca/sitemap.xml
+  /sitemap.xml
+      <?xml version="1.0" encoding="UTF-8"?>
+      <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+        <url><loc>https://www.rickappliancesrepair.ca/</loc></url>
+      </urlset>
+  Later pages: /services/refrigerator-repair/ , /areas/oakville/ and so on. Add each to the sitemap,
+  give it its own title, description, canonical and H1, and link it from the matching card here.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Appliance Repair Mississauga &amp; Toronto | Rick Appliance Repair</title>
+<meta name="description" content="Need appliance repair in Mississauga or Toronto? Rick Appliance Repair offers refrigerator, washer, dryer, dishwasher and oven repairs across the GTA. Call today!">
+<link rel="canonical" href="https://www.rickappliancesrepair.ca/">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_CA">
+<meta property="og:site_name" content="Rick Appliance Repair"><meta property="og:title" content="Appliance Repair Mississauga &amp; Toronto | Rick Appliance Repair">
+<meta property="og:description" content="Need appliance repair in Mississauga or Toronto? Rick Appliance Repair offers refrigerator, washer, dryer, dishwasher and oven repairs across the GTA. Call today!"><meta property="og:url" content="https://www.rickappliancesrepair.ca/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1754732693535-7ffb5e1a51d6?auto=format&fit=crop&q=75&w=1200&h=630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#142B45">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+:root{--navy:#142B45;--amber:#F5A623;--white:#fff;--light:#F3F5F7;--text:#17212B;--muted:#667085;--line:#E5E9EF;--pad:clamp(56px,8vw,112px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 16px/1.65 Inter,system-ui,sans-serif;color:var(--text);background:#fff}
+h1,h2,h3,.brand,.num{font-family:Manrope,system-ui,sans-serif;color:var(--navy);line-height:1.12;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,5.4vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.9rem,3.6vw,3rem);font-weight:800;max-width:18ch}
+h3{font-size:1.25rem;font-weight:700}
+img{display:block;max-width:100%;width:100%;height:auto;object-fit:cover;background:var(--light)}
+.hero-grid,.split,.about,.services,.intro,.areas,.steps,.why,.fgrid,form{grid-template-columns:minmax(0,1fr)}
+a{color:var(--navy)}
+ul,ol{list-style:none}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+section{padding-block:var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:100;background:#fff;padding:10px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.ic{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.label{font-size:.75rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.label:before{content:"";width:32px;height:3px;background:var(--amber)}
+.lead{font-size:1.1rem;color:var(--muted);max-width:58ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:4px;border:2px solid var(--navy);font:600 1rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s,box-shadow .2s;background:#fff;color:var(--navy)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px #142b4526}
+.btn-amber{background:var(--amber);border-color:var(--amber)}.btn-amber:hover{background:#ffb83c}
+.textlink{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--amber);padding:8px 0 4px}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{font-weight:800;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand b{display:grid;place-items:center;width:38px;height:38px;background:var(--navy);color:var(--amber);border-radius:4px}
+nav ul{display:flex;gap:26px}nav a{text-decoration:none;font-weight:500;font-size:.94rem;padding:8px 0}nav a:hover{box-shadow:inset 0 -2px var(--amber)}
+.head-call{display:none}
+.menu{min-width:48px;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:4px;font:600 .85rem Inter;color:var(--navy);padding:0 14px}
+nav{position:absolute;inset:76px 0 auto;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 20px;display:none;max-height:calc(100vh - 76px);overflow:auto}
+nav.open{display:block}nav ul{flex-direction:column;gap:0}nav a{display:block;padding:13px 0;border-bottom:1px solid var(--line)}
+html:not(.js) nav{display:block;position:static;padding:0 20px}html:not(.js) .menu{display:none}html:not(.js) header{position:static}html:not(.js) .bar{flex-wrap:wrap}
+@media(min-width:1040px){.menu{display:none}nav,html:not(.js) nav{display:block;position:static;border:0;padding:0}nav ul{flex-direction:row;gap:26px}nav a{border:0;padding:8px 0}.head-call{display:inline-flex;min-height:44px}}
+.hero{padding-block:40px var(--pad)}
+.hero-grid{display:grid;gap:56px;align-items:center}
+.hero h1 span{box-shadow:inset 0 -.14em var(--amber)}
+.ticks{display:grid;gap:8px;margin:26px 0;font-weight:600;color:var(--navy)}
+.ticks li{display:flex;gap:10px;align-items:center}.ticks li:before{content:"✓";color:#9a6200;font-weight:800}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.rating{display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:26px;text-decoration:none;font-size:.95rem}
+.stars{color:var(--amber);letter-spacing:2px;font-size:1.1rem}
+.photo{position:relative;isolation:isolate}
+.photo:before{content:"";position:absolute;z-index:-1;inset:32px -12px -20px 25%;background:var(--navy)}
+.photo img{filter:saturate(.4);aspect-ratio:4/5;max-height:680px;border-radius:2px}
+.card-float{position:absolute;left:-8px;bottom:28px;background:#fff;padding:18px 22px;border-left:4px solid var(--amber);box-shadow:0 14px 40px #142b4533;max-width:270px}
+.card-float strong{display:block;font:800 1.8rem/1.1 Manrope,system-ui,sans-serif;color:var(--navy)}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.12fr .88fr;gap:72px}.card-float{left:-40px}}
+.trust{background:var(--navy);color:#fff}.trust ul{display:grid;grid-template-columns:1fr 1fr;gap:1px;padding-block:22px}
+.trust li{display:flex;align-items:center;gap:12px;padding:12px 6px;font-weight:600;font-size:.93rem}.trust .ic{color:var(--amber);width:28px;height:28px}
+.trust li:last-child{grid-column:1/-1}
+@media(min-width:900px){.trust ul{grid-template-columns:repeat(5,auto);justify-content:space-between}.trust li:last-child{grid-column:auto}}
+.intro{display:grid;gap:8px;margin-bottom:48px}@media(min-width:900px){.intro{grid-template-columns:1.2fr 1fr;align-items:end;gap:64px}.intro .lead{margin:0}}
+.services{display:grid;gap:56px 32px}
+.svc{display:flex;flex-direction:column}
+.svc-img{overflow:hidden;background:var(--light)}.svc-img img{aspect-ratio:25/17;transition:transform .5s}.svc:hover img{transform:scale(1.035)}
+.svc-body{padding-top:20px;border-bottom:1px solid var(--line);padding-bottom:20px;flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.svc ul{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;margin:14px 0;width:100%;font-size:.93rem}.svc li{padding-left:14px;position:relative}.svc li:before{content:"";position:absolute;left:0;top:.7em;width:6px;height:2px;background:var(--amber)}
+.svc p{color:var(--muted);font-size:.93rem;margin-bottom:auto;padding-bottom:10px}
+@media(min-width:700px){.services{grid-template-columns:repeat(12,minmax(0,1fr))}.svc{grid-column:span 6}}
+@media(min-width:1000px){.svc{grid-column:span 3}.svc:nth-child(-n+2){grid-column:span 6}.svc:nth-child(n+3) ul{grid-template-columns:1fr}.svc:nth-child(-n+2) h3{font-size:1.6rem}}
+.also{margin-top:36px;color:var(--muted)}
+.light{background:var(--light)}
+.split{display:grid;gap:48px}@media(min-width:940px){.split{grid-template-columns:.85fr 1.15fr;gap:80px}.sticky{position:sticky;top:110px;align-self:start}}
+.why{display:grid;gap:0 36px}@media(min-width:620px){.why{grid-template-columns:1fr 1fr}}
+.why li{border-top:2px solid var(--navy);padding:20px 0 34px}.why p{color:var(--muted);margin-top:8px}
+.side-img{margin-top:32px}.side-img img{aspect-ratio:4/3}
+.steps{display:grid;margin-top:56px;counter-reset:s}
+.steps li{position:relative;border-left:2px solid var(--line);padding:0 0 32px 28px}
+.steps li:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--amber)}
+.num{font-size:2.6rem;font-weight:800;display:block;line-height:1;margin-bottom:14px}.steps p{color:var(--muted);margin-top:8px;font-size:.95rem}
+@media(min-width:940px){.steps{grid-template-columns:repeat(5,1fr)}.steps li{border-left:0;border-top:2px solid var(--line);padding:30px 22px 0 0}.steps li:before{left:0;top:-7px}}
+.reviews{background:var(--navy);color:#fff}.reviews h2,.reviews .label{color:#fff}
+.rtrack{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:44px;scrollbar-width:none}
+@media(min-width:820px){.rtrack{grid-auto-columns:calc(50% - 10px)}}
+.rev{scroll-snap-align:start;background:#fff;color:var(--text);padding:32px;display:flex;flex-direction:column;gap:18px;border-top:5px solid var(--amber)}
+.rev blockquote{font:600 1.2rem/1.55 Manrope,system-ui,sans-serif;color:var(--navy);flex:1}
+.tag{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;font-weight:600;color:var(--muted)}
+.src{border-top:1px solid var(--line);padding-top:14px;font-size:.9rem}
+.rnav{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}.rnav .arrow{min-width:52px;padding:0;background:transparent;color:#fff;border-color:#ffffff55}.rnav .more{margin-left:auto}
+.brands{display:grid;grid-template-columns:repeat(2,1fr);margin-top:44px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+@media(min-width:760px){.brands{grid-template-columns:repeat(4,1fr)}}
+.brands li{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 10px;text-align:center;font:800 clamp(1.1rem,2.2vw,1.55rem) Manrope,system-ui,sans-serif;color:var(--navy)}
+.notice{margin-top:24px;border-left:4px solid var(--amber);background:var(--light);padding:18px 22px}
+.areas{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+.areas li{background:#fff;padding:28px}.areas p{margin-top:10px;color:var(--muted);font-size:.95rem}
+.areas li:first-child{background:var(--navy);color:#fff}.areas li:first-child h3,.areas li:first-child p{color:#fff}.areas li:first-child h3{font-size:2rem}
+@media(min-width:800px){.areas{grid-template-columns:repeat(4,1fr)}.areas li:first-child{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:flex-end}}
+.about{display:grid;gap:48px;align-items:center}.about img{aspect-ratio:5/4}.about p+p{margin-top:16px}
+@media(min-width:900px){.about{grid-template-columns:1.1fr .9fr;gap:80px}}
+.faq{border-bottom:1px solid var(--line)}.faq:first-child{border-top:1px solid var(--line)}
+.faq button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;justify-content:space-between;gap:16px;width:100%;padding:22px 0;font:700 1.05rem/1.4 Manrope,system-ui,sans-serif;color:var(--navy)}
+.faq button:focus-visible{outline:3px solid var(--amber)}
+.faq button:after{content:"+";font-size:1.6rem;line-height:1;color:#9a6200}.faq button[aria-expanded=true]:after{content:"–"}
+.ans p{padding-bottom:22px;color:var(--muted)}.js .ans{display:none}.js .ans.open{display:block}
+.contact{background:var(--light)}
+.info{margin-top:30px}.info dt{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-top:20px}.info dd{font-weight:600;overflow-wrap:anywhere}
+.info .big{font:800 clamp(1.8rem,4vw,2.4rem) Manrope,system-ui,sans-serif;text-decoration:none}
+form{background:#fff;padding:clamp(22px,4vw,44px);border-top:5px solid var(--amber);display:grid;gap:18px;box-shadow:0 20px 50px #142b4514}
+@media(min-width:600px){form{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
+label{display:block;font-weight:600;font-size:.9rem;color:var(--navy);margin-bottom:6px}
+input,select,textarea{width:100%;font:400 16px Inter;padding:13px 14px;border:1px solid #98a2b3;border-radius:4px;background:#fff;color:var(--text);min-height:50px}
+[aria-invalid=true]{border-color:#b42318;border-width:2px}.err{color:#b42318;font-size:.85rem;min-height:1.2em;display:block}
+.hp{position:absolute;left:-9999px}
+#status{font-weight:500}#status a{font-weight:700}
+footer{background:#0e2035;color:#c9d1dc;padding-block:64px 32px;font-size:.93rem}footer a{color:#fff;text-decoration:none}footer a:hover{text-decoration:underline}
+footer h2{color:#fff;font-size:1rem;margin-bottom:14px}footer li{padding:3px 0}
+.fgrid{display:grid;gap:36px}@media(min-width:640px){.fgrid{grid-template-columns:1fr 1fr}}@media(min-width:1000px){.fgrid{grid-template-columns:1.5fr 1fr 1fr 1fr 1.3fr}}
+.legal{border-top:1px solid #ffffff22;margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;gap:12px 32px}summary{cursor:pointer}
+.floats{position:fixed;right:20px;bottom:20px;z-index:60;display:none;flex-direction:column;gap:10px;align-items:flex-end}
+.floats a{box-shadow:0 10px 30px #142b4555;border-radius:40px}
+.mobar{position:fixed;inset:auto 0 0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line)}
+.wa-m{display:none}
+body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+@media(min-width:768px){.floats{display:flex}.mobar{display:none}body{padding-bottom:0}footer{padding-bottom:110px}}
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .reveal{opacity:1;transform:none}}
+
+/* ---------- v2: bold look + motion ---------- */
+main{overflow-x:clip}
+.progress{position:fixed;left:0;top:0;height:3px;width:100%;background:var(--amber);transform-origin:0 50%;transform:scaleX(0);z-index:80}
+.topbar{background:#0b1a2c;color:#dbe3ee;font-size:.82rem}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-block:8px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none}.topbar b{color:var(--amber)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#98a2b3;margin-right:8px}.dot.on{background:#3ddc84;animation:blink 1.8s infinite}
+header{transition:box-shadow .3s}header.scrolled{box-shadow:0 10px 30px #142b4522}
+.btn{border-radius:40px;position:relative;overflow:hidden}
+.btn-amber:after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#ffffff88,transparent);transform:skewX(-20deg);animation:shine 3.6s ease-in-out infinite}
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding-block:clamp(44px,6vw,88px) clamp(96px,10vw,140px)}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;border:1px solid #f5a62338;width:560px;height:560px;right:-180px;top:-220px;animation:spin 40s linear infinite;border-top-color:var(--amber)}
+.hero:after{width:380px;height:380px;left:-190px;right:auto;top:auto;bottom:-170px;animation-direction:reverse}
+.hero .wrap{position:relative;z-index:1}
+.hero h1,.hero .label,.hero .ticks,.hero .rating{color:#fff}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.9rem)}
+.hero{padding-top:clamp(28px,4vw,52px)}.hero .label{margin-bottom:12px}.hero .ticks{margin:22px 0 0}.photo img{max-height:580px}
+.hero h1 span{display:block;color:var(--amber);box-shadow:none}
+.hero .lead{color:#c5d0df;margin-bottom:24px}
+.hero .ticks li{background:#ffffff12;border:1px solid #ffffff24;border-radius:40px;padding:7px 16px;font-size:.9rem}.hero .ticks{display:flex;flex-wrap:wrap}.hero .ticks li:before{color:var(--amber)}
+.hero .btn:not(.btn-amber){background:transparent;color:#fff;border-color:#ffffff77}
+.hero .btn-amber{animation:pulse 2.4s infinite}
+.photo:before{background:var(--amber);inset:28px -16px -16px 28px;border-radius:200px 24px 24px 24px}
+.photo img{border-radius:200px 24px 24px 24px;filter:saturate(.55)}
+.card-float{color:var(--text);border:0;border-radius:18px;animation:float 5s ease-in-out infinite}
+.chip-float{position:absolute;right:-6px;top:56px;background:#fff;color:var(--navy);border-radius:40px;padding:10px 18px;font-weight:600;font-size:.9rem;box-shadow:0 14px 34px #0005;animation:float 4s ease-in-out -2s infinite}
+.js .hero [data-in]{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--d)*90ms)}
+.picker{position:relative;z-index:2;background:#fff;margin-top:-64px;border-radius:24px;box-shadow:0 30px 70px #142b4530;padding:24px clamp(16px,3vw,32px)}
+.picker h2{font-size:1.35rem;max-width:none;margin-bottom:16px}
+.picker ul{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}@media(min-width:860px){.picker ul{grid-template-columns:repeat(6,1fr)}}
+.picker button{width:100%;cursor:pointer;background:var(--light);border:2px solid transparent;border-radius:16px;padding:16px 6px;font:600 .85rem Inter,sans-serif;color:var(--navy);display:grid;justify-items:center;gap:8px;transition:transform .25s,background .25s,border-color .25s}
+.picker button:hover{transform:translateY(-6px);background:#fff;border-color:var(--amber)}.picker .ic{width:34px;height:34px}.picker button:hover .ic{animation:wiggle .6s}
+.stats{display:grid;gap:14px;grid-template-columns:repeat(2,1fr);padding-block:56px 0}@media(min-width:860px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats li{text-align:center;padding:12px}.stats strong{display:block;font:800 clamp(2.4rem,5vw,3.8rem)/1 Manrope,system-ui,sans-serif;color:var(--navy)}.stats strong i{font-style:normal;color:var(--amber)}.stats span{color:var(--muted);font-weight:600;font-size:.9rem}
+.marquee{overflow:hidden;background:var(--navy);color:#fff;padding-block:18px;transform:rotate(-1.2deg) scale(1.02);margin-block:40px 0}
+.marquee ul{display:flex;width:max-content;animation:slide 28s linear infinite}.marquee:hover ul{animation-play-state:paused}
+.marquee li{white-space:nowrap;font:800 1.4rem Manrope,system-ui,sans-serif;padding-inline:28px;display:flex;gap:56px;align-items:center}.marquee li:after{content:"✦";color:var(--amber);font-size:1rem}
+.svc{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 24px #142b4514;transition:transform .35s,box-shadow .35s}
+.svc:hover{transform:translateY(-10px);box-shadow:0 28px 50px #142b452e}
+.svc-body{border:0;padding:22px;border-top:4px solid var(--navy);transition:border-color .3s}.svc:hover .svc-body{border-color:var(--amber)}
+.textlink{border:0;background:var(--navy);color:#fff;border-radius:40px;padding:11px 20px;transition:background .25s,color .25s}.textlink:hover,.svc:hover .textlink{background:var(--amber);color:var(--navy)}
+.why li{border:0;background:#fff;border-radius:18px;padding:24px;margin-bottom:18px;transition:transform .3s,box-shadow .3s}.why li:hover{transform:translateY(-6px);box-shadow:0 18px 36px #142b451f}
+.why li:before{content:"✓";display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--amber);color:var(--navy);font-weight:800;margin-bottom:14px}
+.side-img img,.about img{border-radius:24px}
+.band{background:var(--amber);padding-block:48px}.band .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}.band h2{max-width:22ch;font-size:clamp(1.6rem,3vw,2.4rem)}
+.band .btn{background:var(--navy);color:#fff}
+.rev{border-radius:22px;border-top-width:6px}
+.areas{background:none;border:0;gap:14px}.areas li{border-radius:20px;border:1px solid var(--line);transition:transform .3s,border-color .3s}.areas li:hover{transform:translateY(-6px);border-color:var(--amber)}
+.brands li{transition:background .25s,color .25s}.brands li:hover{background:var(--navy);color:#fff}
+form{border-radius:24px}input,select,textarea{border-radius:12px}
+.js .reveal{transform:translateY(40px) scale(.97);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .35s}.js .reveal.in{transform:none}
+.js .svc.reveal.in:hover{transform:translateY(-10px)}.js .why li.reveal.in:hover{transform:translateY(-6px)}
+/* floating buttons, right side, every screen size */
+.floats{display:flex;right:16px;bottom:calc(88px + env(safe-area-inset-bottom));gap:12px}
+.floats .callf{display:none}
+@media(min-width:768px){.floats{right:22px;bottom:22px}.floats .callf{display:inline-flex}}
+.wa{display:flex;align-items:center;gap:10px;text-decoration:none}
+.floats .wa{box-shadow:none;border-radius:0}
+.wa i{display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:#25D366;box-shadow:0 10px 28px #0000004d;position:relative;transition:transform .25s}
+.wa i:before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ring 1.9s ease-out infinite}
+.wa svg{width:32px;height:32px}.wa:hover i{transform:scale(1.1) rotate(-8deg)}
+.wa span{background:#fff;color:var(--navy);font-weight:600;font-size:.88rem;padding:9px 14px;border-radius:30px;box-shadow:0 8px 22px #0003;opacity:0;transform:translateX(10px);transition:.25s;pointer-events:none}
+.wa:hover span,.wa:focus-visible span{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes shine{0%,55%{left:-60%}85%,100%{left:130%}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #f5a62399}70%,100%{box-shadow:0 0 0 18px #f5a62300}}
+@keyframes ring{from{opacity:.8}to{transform:scale(1.7);opacity:0}}
+@keyframes blink{50%{opacity:.35}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes wiggle{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}.marquee ul{flex-wrap:wrap;width:auto;justify-content:center}.marquee li[aria-hidden]{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["LocalBusiness", "HomeAndConstructionBusiness"], "@id": "https://www.rickappliancesrepair.ca/#business", "name": "Rick Appliance Repair", "url": "https://www.rickappliancesrepair.ca/", "telephone": "+1-416-276-7900", "email": "rickappliances@gmail.com", "description": "Need appliance repair in Mississauga or Toronto? Rick Appliance Repair offers refrigerator, washer, dryer, dishwasher and oven repairs across the GTA. Call today!", "address": {"@type": "PostalAddress", "addressLocality": "Mississauga", "addressRegion": "ON", "addressCountry": "CA"}, "areaServed": [{"@type": "City", "name": "Mississauga"}, {"@type": "City", "name": "Toronto"}, {"@type": "City", "name": "Oakville"}, {"@type": "City", "name": "Woodbridge"}, {"@type": "City", "name": "Burlington"}], "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://homestars.com/companies/2798932-rick-appliance-repair-inc"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Refrigerator Repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Washer Repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dryer Repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Oven & Stove Repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dishwasher Repair"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Microwave Repair"}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you offer same-day appliance repair in Mississauga?", "acceptedAnswer": {"@type": "Answer", "text": "Same-day or next-day service is often available. It depends on the day’s schedule and the parts needed, so call (416) 276-7900 to check."}}, {"@type": "Question", "name": "How much does appliance repair cost?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the appliance, the fault and any parts required. There is a flat diagnostic fee, and you’ll know the repair price before work begins."}}, {"@type": "Question", "name": "Do you charge a diagnostic fee?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a flat diagnostic fee. Please call for the current amount before booking."}}, {"@type": "Question", "name": "Do you offer a warranty on repairs?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Repairs carry a 90-day parts and labour guarantee. Ask us about the details for your repair."}}, {"@type": "Question", "name": "Which appliance brands do you service?", "acceptedAnswer": {"@type": "Answer", "text": "Major brands including Whirlpool, LG, Samsung, GE, Bosch, KitchenAid, Maytag and Frigidaire. Contact us to confirm your brand and model. We do not service Sub-Zero."}}, {"@type": "Question", "name": "Do you repair refrigerators and freezers?", "acceptedAnswer": {"@type": "Answer", "text": "We repair refrigerators, including cooling, leak, ice maker and compressor problems. For a stand-alone freezer, please call to confirm."}}, {"@type": "Question", "name": "Do you repair washers and dryers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Common calls include drainage, drum, leak, spin, heating and sensor problems."}}, {"@type": "Question", "name": "Which areas do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "Mississauga, Toronto, Oakville, Woodbridge and Burlington. If you’re outside these areas, call and ask."}}, {"@type": "Question", "name": "Do you service Sub-Zero appliances?", "acceptedAnswer": {"@type": "Answer", "text": "No. Rick Appliance Repair does not service Sub-Zero appliances."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="topbar"><div class="wrap"><span><span class="dot"></span><span id="openText">Mon–Fri 9–7, Sat 9–5</span></span><a href="https://homestars.com/companies/2798932-rick-appliance-repair-inc" target="_blank" rel="noopener"><b>★ 5/5</b> on HomeStars · 600+ reviews</a></div></div>
+<header><div class="wrap bar">
+<a class="brand" href="#main"><b aria-hidden="true">R</b>Rick Appliance Repair</a>
+<nav id="nav" aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#areas">Service areas</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<a class="btn btn-amber head-call" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(416) 276-7900</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div><p data-in style="--d:0" class="label">Family-run appliance repair</p>
+<h1 data-in style="--d:1">Appliance Problems? <span>Let’s Get Them Fixed.</span></h1>
+<p data-in style="--d:2" class="lead">Reliable refrigerator, washer, dryer, dishwasher and oven repairs across Mississauga, Toronto and the Greater Toronto Area. Backed by over 35 years of experience and a 90-day repair guarantee.</p>
+<div data-in style="--d:3" class="ctas"><a class="btn btn-amber" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call Rick – (416) 276-7900</a><a class="btn" href="#contact">Request a Service Quote</a></div>
+<ul data-in style="--d:4" class="ticks"><li>35+ Years of Experience</li><li>Same-Day / Next-Day Service</li><li>90-Day Parts &amp; Labour Guarantee</li></ul>
+<a data-in style="--d:5" class="rating" href="https://homestars.com/companies/2798932-rick-appliance-repair-inc" target="_blank" rel="noopener"><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span><span><strong>5/5 on HomeStars</strong> · 600+ reviews</span></a></div>
+<div data-in style="--d:6" class="photo"><img src="https://images.unsplash.com/photo-1754732693535-7ffb5e1a51d6?auto=format&fit=crop&q=75&w=800&h=1000" srcset="https://images.unsplash.com/photo-1754732693535-7ffb5e1a51d6?auto=format&fit=crop&q=75&w=480&h=600 480w, https://images.unsplash.com/photo-1754732693535-7ffb5e1a51d6?auto=format&fit=crop&q=75&w=800&h=1000 800w, https://images.unsplash.com/photo-1754732693535-7ffb5e1a51d6?auto=format&fit=crop&q=75&w=1200&h=1500 1200w" sizes="(min-width:900px) 44vw, 100vw" width="800" height="1000" alt="Washing machine opened for repair, showing the motor, drive belt and wiring" fetchpriority="high" decoding="async">
+<span class="chip-float">✓ 90-day guarantee</span>
+<p class="card-float"><strong>35+ years</strong>Your trusted local appliance repair experts across the GTA.</p></div>
+</div></section>
+<div class="wrap picker reveal"><h2>What needs fixing? Tap your appliance</h2><ul><li><button type="button" data-pick="Refrigerator"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M6 10h12M9 5v2M9 13v4"/></svg>Refrigerator</button></li><li><button type="button" data-pick="Washer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="5"/><path d="M7 6h.01M10 6h.01"/></svg>Washer</button></li><li><button type="button" data-pick="Dryer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="5"/><path d="M10 13c1-1 1 1 2 0s1 1 2 0M14 6h3"/></svg>Dryer</button></li><li><button type="button" data-pick="Oven / Stove"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M8 6h.01M12 6h.01M16 6h.01"/><rect x="7" y="12" width="10" height="6"/></svg>Oven / Stove</button></li><li><button type="button" data-pick="Dishwasher"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 8h16M9 5.500h6M8 17c2-5 6-5 8 0z"/></svg>Dishwasher</button></li><li><button type="button" data-pick="Microwave"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="5" y="8" width="10" height="8"/><path d="M18 9h.01M18 12h.01M18 15h.01"/></svg>Microwave</button></li></ul></div>
+<ul class="wrap stats"><li class="reveal"><strong><b data-count="35">35</b><i>+</i></strong><span>Years of experience</span></li><li class="reveal"><strong><b data-count="600">600</b><i>+</i></strong><span>HomeStars reviews</span></li><li class="reveal"><strong><b data-count="90">90</b></strong><span>Day parts &amp; labour guarantee</span></li><li class="reveal"><strong><b data-count="5">5</b><i>★</i></strong><span>HomeStars rating</span></li></ul>
+<div class="marquee"><ul><li>35+ Years Experience</li><li>Family-Run Business</li><li>Upfront Diagnostic Pricing</li><li>90-Day Guarantee</li><li>Major Appliance Brands</li><li aria-hidden=true>35+ Years Experience</li><li aria-hidden=true>Family-Run Business</li><li aria-hidden=true>Upfront Diagnostic Pricing</li><li aria-hidden=true>90-Day Guarantee</li><li aria-hidden=true>Major Appliance Brands</li></ul></div>
+
+<section id="services"><div class="wrap">
+<div class="intro"><h2>Expert Repairs for the Appliances Your Home Depends On</h2><p class="lead">From refrigerators that stop cooling to dryers that won’t heat, we help homeowners get their essential appliances working again.</p></div>
+<div class="services"><article class="svc reveal" id="refrigerator-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1629042306548-1bfb25a3ff78?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1629042306548-1bfb25a3ff78?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1629042306548-1bfb25a3ff78?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1629042306548-1bfb25a3ff78?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Stainless steel refrigerator in a bright home kitchen" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Refrigerator Repair</h3><ul><li>Cooling problems</li><li>Water leaks</li><li>Ice maker issues</li><li>Compressor problems</li></ul><p>Food can’t wait, so call as soon as the temperature starts creeping up.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Refrigerator Repair</span></a></div></article>
+<article class="svc reveal" id="washer-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Front-load washing machine in a tidy home laundry room" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Washer Repair</h3><ul><li>Drainage problems</li><li>Drum issues</li><li>Water leaks</li><li>Spin cycle faults</li></ul><p>Standing water or a drum that won’t spin? Stop the cycle and give us a call.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Washer Repair</span></a></div></article>
+<article class="svc reveal" id="dryer-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1742344334609-a92761c4b1d5?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1742344334609-a92761c4b1d5?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1742344334609-a92761c4b1d5?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1742344334609-a92761c4b1d5?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Person lifting damp laundry out of a front-loading drum" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Dryer Repair</h3><ul><li>No heat</li><li>Drum not spinning</li><li>Strange noises</li><li>Sensor issues</li></ul><p>Long drying times and new noises are worth checking early.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Dryer Repair</span></a></div></article>
+<article class="svc reveal" id="oven-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1677727852911-74e9d5269003?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1677727852911-74e9d5269003?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1677727852911-74e9d5269003?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1677727852911-74e9d5269003?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Close view of a stainless steel stove and its control knobs" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Oven &amp; Stove Repair</h3><ul><li>Heating elements</li><li>Ignition problems</li><li>Temperature issues</li><li>Control board faults</li></ul><p>If you smell gas, leave the home and call your gas utility or 911 first.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Oven &amp; Stove Repair</span></a></div></article>
+<article class="svc reveal" id="dishwasher-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1581622558663-b2e33377dfb2?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Open dishwasher rack filled with plates and cutlery" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Dishwasher Repair</h3><ul><li>Drainage issues</li><li>Water leakage</li><li>Spray arm problems</li><li>Door seal faults</li></ul><p>A small leak can damage flooring and cabinets if it’s left alone.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Dishwasher Repair</span></a></div></article>
+<article class="svc reveal" id="microwave-repair">
+<div class="svc-img"><img src="https://images.unsplash.com/photo-1626143508000-4b5904e5e84a?auto=format&fit=crop&q=75&w=800&h=544" srcset="https://images.unsplash.com/photo-1626143508000-4b5904e5e84a?auto=format&fit=crop&q=75&w=480&h=326 480w, https://images.unsplash.com/photo-1626143508000-4b5904e5e84a?auto=format&fit=crop&q=75&w=800&h=544 800w, https://images.unsplash.com/photo-1626143508000-4b5904e5e84a?auto=format&fit=crop&q=75&w=1200&h=816 1200w" sizes="(min-width:1000px) 50vw, 100vw" width="800" height="544" alt="Silver countertop microwave on a dark marble counter" loading="lazy" decoding="async"></div>
+<div class="svc-body"><h3>Microwave Repair</h3><ul><li>Heating problems</li><li>Turntable issues</li><li>Control panel faults</li></ul><p>Please don’t open the casing yourself. Microwaves can hold a dangerous charge even unplugged.</p>
+<a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call for service<span class="sr"> – Microwave Repair</span></a></div></article>
+</div>
+<p class="also">We also help with dryer vents and range hoods. <a href="tel:+14162767900">Call (416) 276-7900</a> to ask.</p>
+</div></section>
+
+<section id="why" class="light"><div class="wrap split">
+<div class="sticky"><p class="label">Why choose Rick</p><h2>Good Service. Honest Advice. Repairs Done Right.</h2><p class="lead">A broken appliance throws off the whole week. We keep it simple: show up, explain the problem plainly and fix it properly.</p>
+<div class="side-img"><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&q=75&w=800&h=600" srcset="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&q=75&w=480&h=360 480w, https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&q=75&w=800&h=600 800w, https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&q=75&w=1200&h=900 1200w" sizes="(min-width:940px) 40vw, 100vw" width="800" height="600" alt="White family kitchen with an island and built-in appliances" loading="lazy" decoding="async"></div></div>
+<ul class="why"><li class="reveal"><h3>Over 35 years of experience</h3><p>We’ve seen a lot of worn pumps and tired heating elements. That helps us find the real fault sooner.</p></li><li class="reveal"><h3>Family-run local business</h3><p>You’re dealing with a local family business, based right here in Mississauga.</p></li><li class="reveal"><h3>Upfront diagnostic pricing</h3><p>There’s a flat diagnostic fee, and you approve the price before repair work starts.</p></li><li class="reveal"><h3>90-day parts &amp; labour guarantee</h3><p>Our repairs are backed for 90 days, both the part and the work.</p></li><li class="reveal"><h3>Same-day or next-day scheduling</h3><p>Most calls are booked the same or next day, depending on availability.</p></li><li class="reveal"><h3>Fully equipped service team</h3><p>We come prepared with tools and common parts. If a part has to be ordered, we’ll tell you.</p></li></ul>
+</div></section>
+
+<div class="band"><div class="wrap"><h2>Fridge warm? Washer full of water? Call before it gets worse.</h2><a class="btn" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(416) 276-7900</a></div></div>
+
+<section id="process"><div class="wrap"><p class="label">How it works</p><h2>From first call to finished repair</h2>
+<ol class="steps"><li class="reveal"><span class="num">01</span><h3>Call or text</h3><p>Tell us which appliance is having problems.</p></li><li class="reveal"><span class="num">02</span><h3>Diagnosis</h3><p>We assess the problem and explain the available repair options.</p></li><li class="reveal"><span class="num">03</span><h3>Approve the estimate</h3><p>Understand the pricing before repair work begins.</p></li><li class="reveal"><span class="num">04</span><h3>Repair &amp; testing</h3><p>We complete the repair and check the appliance.</p></li><li class="reveal"><span class="num">05</span><h3>Peace of mind</h3><p>Your repair is backed by our 90-day parts and labour guarantee.</p></li></ol></div></section>
+
+<section id="reviews" class="reviews"><div class="wrap"><p class="label">Customer reviews</p><h2>Trusted by Homeowners Across the GTA</h2>
+<ul class="rtrack" tabindex="0" aria-label="Customer reviews from HomeStars"><li class="rev"><p class="tag">Dryer repair</p><blockquote><p>“They came the day after I called them. Changed all the wheels and pulleys, lubricated and cleaned out all the lint. Came on time, cleaned up and was very courteous. I will use them again.”</p></blockquote><p><strong>Taleen</strong><br>Mississauga, ON · November 2023</p><p class="src"><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span> HomeStars · <a href="https://homestars.com/companies/2798932-rick-appliance-repair-inc/reviews/1163988" target="_blank" rel="noopener">View this review</a></p></li><li class="rev"><p class="tag">Refrigerator repair</p><blockquote><p>“Rick is excellent and very pleasant. He repaired my refrigerator handle as per my request.”</p></blockquote><p><strong>Private User</strong><br>Mississauga, ON · November 2023</p><p class="src"><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span> HomeStars · <a href="https://homestars.com/companies/2798932-rick-appliance-repair-inc/reviews/1160909" target="_blank" rel="noopener">View this review</a></p></li><li class="rev"><p class="tag">Leaking dishwasher repair</p><blockquote><p>“Rick was very responsive to my request. He identified the issue immediately and completed the repair. I would highly recommend Rick for appliance repairs.”</p></blockquote><p><strong>Doreen</strong><br>Mississauga, ON · November 2022</p><p class="src"><span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span> HomeStars · <a href="https://homestars.com/companies/2798932-rick-appliance-repair-inc/reviews/1083071" target="_blank" rel="noopener">View this review</a></p></li></ul>
+<div class="rnav"><button type="button" class="btn arrow" data-dir="-1" aria-label="Previous review">←</button><button type="button" class="btn arrow" data-dir="1" aria-label="Next review">→</button><button type="button" class="btn arrow" id="pause">❚❚</button>
+<a class="btn btn-amber more" href="https://homestars.com/companies/2798932-rick-appliance-repair-inc" target="_blank" rel="noopener">Read More Customer Reviews</a></div></div></section>
+
+<section id="brands"><div class="wrap"><h2>We Work With Major Appliance Brands</h2>
+<ul class="brands"><li>Whirlpool</li><li>LG</li><li>Samsung</li><li>GE</li><li>Bosch</li><li>KitchenAid</li><li>Maytag</li><li>Frigidaire</li></ul>
+<div class="notice"><p>Contact us to confirm service availability for your appliance brand and model.</p><p><strong>Please note: we do not service Sub-Zero appliances.</strong></p></div></div></section>
+
+<section id="areas" class="light"><div class="wrap"><h2>Local Appliance Repair Across the Greater Toronto Area</h2>
+<p class="lead">Searching for “appliance repair near me”? We serve these five communities, including <strong>oven repair in the GTA</strong>.</p>
+<ul class="areas"><li><h3>Mississauga</h3><p>Our home base. For <strong>appliance repair in Mississauga</strong>, including <strong>refrigerator repair</strong>, <strong>washer repair</strong> and <strong>dishwasher repair</strong>, call us directly.</p></li><li><h3>Toronto</h3><p>Condo, semi or detached, we handle <strong>appliance repair in Toronto</strong>, including <strong>dryer repair</strong> when a load comes out cold and damp.</p></li><li><h3>Oakville</h3><p>Kitchen and laundry repairs for Oakville households, landlords and property managers.</p></li><li><h3>Woodbridge</h3><p>Fridge, stove, washer and dryer service for Woodbridge families.</p></li><li><h3>Burlington</h3><p>In-home appliance repairs for Burlington homeowners and rental properties.</p></li></ul></div></section>
+
+<section id="about"><div class="wrap about">
+<div><img src="https://images.unsplash.com/photo-1642497590397-7f4384a19966?auto=format&fit=crop&q=75&w=800&h=640" srcset="https://images.unsplash.com/photo-1642497590397-7f4384a19966?auto=format&fit=crop&q=75&w=480&h=384 480w, https://images.unsplash.com/photo-1642497590397-7f4384a19966?auto=format&fit=crop&q=75&w=800&h=640 800w, https://images.unsplash.com/photo-1642497590397-7f4384a19966?auto=format&fit=crop&q=75&w=1200&h=960 1200w" sizes="(min-width:900px) 52vw, 100vw" width="800" height="640" alt="Home kitchen with a stainless steel refrigerator, microwave and cooktop" loading="lazy" decoding="async"></div>
+<div><p class="label">About Rick</p><h2>A Family-Run Business Built on Experience and Trust</h2>
+<p class="lead">Rick Appliance Repair has over 35 years of experience helping households keep their kitchens and laundry rooms running.</p>
+<p>Our approach is practical. We find the fault, explain your options in everyday language and give you the price before we start. You decide what happens next.</p>
+<p>Whether you own your home, rent out a unit or manage several, we want you to feel comfortable calling us again.</p>
+<p><a class="textlink" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Talk to us: (416) 276-7900</a></p></div></div></section>
+
+<section id="faq" class="light"><div class="wrap split"><div><p class="label">FAQ</p><h2>Questions before you call</h2><p class="lead">Don’t see yours? Call <a href="tel:+14162767900">(416) 276-7900</a>.</p></div><div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a0" id="q0">Do you offer same-day appliance repair in Mississauga?</button></h3><div class="ans" id="a0" role="region" aria-labelledby="q0"><p>Same-day or next-day service is often available. It depends on the day’s schedule and the parts needed, so call (416) 276-7900 to check.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a1" id="q1">How much does appliance repair cost?</button></h3><div class="ans" id="a1" role="region" aria-labelledby="q1"><p>It depends on the appliance, the fault and any parts required. There is a flat diagnostic fee, and you’ll know the repair price before work begins.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a2" id="q2">Do you charge a diagnostic fee?</button></h3><div class="ans" id="a2" role="region" aria-labelledby="q2"><p>Yes, a flat diagnostic fee. Please call for the current amount before booking.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a3" id="q3">Do you offer a warranty on repairs?</button></h3><div class="ans" id="a3" role="region" aria-labelledby="q3"><p>Yes. Repairs carry a 90-day parts and labour guarantee. Ask us about the details for your repair.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a4" id="q4">Which appliance brands do you service?</button></h3><div class="ans" id="a4" role="region" aria-labelledby="q4"><p>Major brands including Whirlpool, LG, Samsung, GE, Bosch, KitchenAid, Maytag and Frigidaire. Contact us to confirm your brand and model. We do not service Sub-Zero.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a5" id="q5">Do you repair refrigerators and freezers?</button></h3><div class="ans" id="a5" role="region" aria-labelledby="q5"><p>We repair refrigerators, including cooling, leak, ice maker and compressor problems. For a stand-alone freezer, please call to confirm.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a6" id="q6">Do you repair washers and dryers?</button></h3><div class="ans" id="a6" role="region" aria-labelledby="q6"><p>Yes. Common calls include drainage, drum, leak, spin, heating and sensor problems.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a7" id="q7">Which areas do you serve?</button></h3><div class="ans" id="a7" role="region" aria-labelledby="q7"><p>Mississauga, Toronto, Oakville, Woodbridge and Burlington. If you’re outside these areas, call and ask.</p></div></div><div class="faq"><h3><button type="button" aria-expanded="false" aria-controls="a8" id="q8">Do you service Sub-Zero appliances?</button></h3><div class="ans" id="a8" role="region" aria-labelledby="q8"><p>No. Rick Appliance Repair does not service Sub-Zero appliances.</p></div></div></div></div></section>
+
+<section id="contact" class="contact"><div class="wrap split">
+<div><h2>Need an Appliance Repair? Let’s Talk.</h2>
+<dl class="info"><dt>Business</dt><dd>Rick Appliance Repair</dd>
+<dt>Phone</dt><dd><a class="big" href="tel:+14162767900">(416) 276-7900</a></dd>
+<dt>Email</dt><dd><a href="mailto:rickappliances@gmail.com">rickappliances@gmail.com</a></dd>
+<dt>Location</dt><dd>Mississauga, Ontario, Canada</dd>
+<dt>Business hours</dt><dd>Monday–Friday: 9 AM–7 PM<br>Saturday: 9 AM–5 PM<br>Sunday: Closed</dd></dl></div>
+<form id="quote" novalidate><noscript class="full">Please call (416) 276-7900 or email rickappliances@gmail.com.</noscript><div><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-err"><span class="err" id="name-err"></span></div><div><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-err"><span class="err" id="phone-err"></span></div><div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err"><span class="err" id="email-err"></span></div><div><label for="appliance">Appliance type</label><select id="appliance" name="appliance" required aria-describedby="appliance-err"><option value="">Select…</option><option>Refrigerator</option><option>Washer</option><option>Dryer</option><option>Oven / Stove</option><option>Dishwasher</option><option>Microwave</option><option>Range hood / Vent</option><option>Other</option></select><span class="err" id="appliance-err"></span></div><div class=full><label for="problem">Describe the problem</label><textarea id="problem" name="problem" rows="4" required aria-describedby="problem-err"></textarea><span class="err" id="problem-err"></span></div><div class=full><label for="date">Preferred service date (optional)</label><input id="date" name="date" type="date" aria-describedby="date-err"><span class="err" id="date-err"></span></div><div class="hp" aria-hidden="true"><input name="company" tabindex="-1" autocomplete="off" aria-label="Leave empty"></div><button class="btn btn-amber full" type="submit">Request a Repair Quote</button><p id="status" class="full" role="status"></p></form>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="fgrid">
+<div><h2>Rick Appliance Repair</h2><p>A family-run appliance repair business in Mississauga with over 35 years of experience.</p></div>
+<div><h2>Quick links</h2><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#areas">Service areas</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+<div><h2>Services</h2><ul><li><a href="#refrigerator-repair">Refrigerator Repair</a></li><li><a href="#washer-repair">Washer Repair</a></li><li><a href="#dryer-repair">Dryer Repair</a></li><li><a href="#oven-repair">Oven &amp; Stove Repair</a></li><li><a href="#dishwasher-repair">Dishwasher Repair</a></li><li><a href="#microwave-repair">Microwave Repair</a></li></ul></div>
+<div><h2>Locations</h2><ul><li><a href="#areas">Mississauga</a></li><li><a href="#areas">Toronto</a></li><li><a href="#areas">Oakville</a></li><li><a href="#areas">Woodbridge</a></li><li><a href="#areas">Burlington</a></li></ul></div>
+<div><h2>Contact</h2><p><a href="tel:+14162767900">(416) 276-7900</a><br><a href="mailto:rickappliances@gmail.com">rickappliances@gmail.com</a></p><p>Mon–Fri 9 AM–7 PM<br>Sat 9 AM–5 PM</p></div>
+</div><div class="legal"><span>© <span id="yr">2026</span> Rick Appliance Repair · Mississauga, Ontario</span><span>Website Sample Developed By <a href="#" id="credit-link"><strong>TheVisiblers</strong></a></span><details><summary>Privacy Policy</summary><p>Placeholder: add your privacy policy here before collecting enquiries.</p></details></div></div></footer>
+<div class="floats"><a class="wa" href="https://wa.me/14162767900?text=Hi%20Rick%2C%20I%20need%20help%20with%20an%20appliance%20repair." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><span>Chat on WhatsApp</span><i><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11 19.800L3 29l6.400-1.900A13 13 0 1 0 16 3zm0 23.600c-2 0-3.900-.600-5.500-1.600l-.400-.200-3.800 1.100 1.100-3.700-.300-.400A10.700 10.700 0 1 1 16 26.600zm6-7.900c-.300-.200-2-1-2.300-1.100s-.500-.200-.700.200-.800 1.100-1 1.300-.400.200-.700.100a8.700 8.700 0 0 1-4.400-3.800c-.300-.600.300-.500 1-1.700.100-.200 0-.400 0-.600l-1-2.500c-.300-.600-.600-.500-.800-.5h-.700a1.300 1.300 0 0 0-1 .500 4 4 0 0 0-1.200 3c0 1.700 1.300 3.400 1.500 3.700.200.200 2.500 3.900 6.200 5.400 2.300 1 3.200 1.100 4.400.9.700-.1 2-.800 2.300-1.600s.3-1.500.200-1.600-.300-.200-.600-.400z"/></svg></i></a><a class="btn btn-amber callf" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call Now</a></div>
+<div class="mobar"><a class="btn btn-amber" href="tel:+14162767900"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call Now</a><a class="btn" href="#contact">Get a Quote</a></div>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();
+(function(){
+// ---- SETTINGS: edit these ----
+var FORM_ENDPOINT = '';   // e.g. your Formspree URL. Empty = nothing is sent; visitor gets an email draft.
+var EMAIL = 'rickappliances@gmail.com';
+
+var $=function(s){return document.querySelector(s)}, $$=function(s){return [].slice.call(document.querySelectorAll(s))};
+var menu=$('.menu'), nav=$('nav');
+function setMenu(o){nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o);menu.textContent=o?'Close':'Menu'}
+menu.addEventListener('click',function(){setMenu(!nav.classList.contains('open'))});
+nav.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+
+$$('.faq button').forEach(function(b){b.addEventListener('click',function(){
+  var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',o);
+  document.getElementById(b.getAttribute('aria-controls')).classList.toggle('open',o)})});
+
+var track=$('.rtrack');
+$$('[data-dir]').forEach(function(b){b.addEventListener('click',function(){
+  var step=track.firstElementChild.offsetWidth+20, max=track.scrollWidth-track.clientWidth, d=+b.dataset.dir;
+  var x=track.scrollLeft+d*step;
+  if(d>0&&track.scrollLeft>=max-5)x=0; if(d<0&&track.scrollLeft<=5)x=max;
+  track.scrollTo({left:x})})});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)track.style.scrollBehavior='smooth';
+
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'});$$('.reveal').forEach(function(el){io.observe(el)})}
+else $$('.reveal').forEach(function(el){el.classList.add('in')});
+
+
+var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// scroll progress + header shadow
+var bar=$('.progress'),head=$('header');
+function onScroll(){var h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';head.classList.toggle('scrolled',h.scrollTop>10)}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+// open / closed, Toronto time
+(function(){try{var p={};new Intl.DateTimeFormat('en-US',{timeZone:'America/Toronto',weekday:'short',hour:'numeric',hourCycle:'h23'}).formatToParts(new Date()).forEach(function(x){p[x.type]=x.value});
+var h=+p.hour,d=p.weekday,open=d!=='Sun'&&h>=9&&h<(d==='Sat'?17:19);
+$('#openText').textContent=open?'Open now, call us':'Closed now. Mon–Fri 9–7, Sat 9–5';$('.dot').classList.toggle('on',open)}catch(e){}})();
+// count-up numbers
+if(!still&&'IntersectionObserver' in window){var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);var el=e.target,end=+el.dataset.count,t0=null;
+requestAnimationFrame(function step(t){t0=t0||t;var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step)})})},{threshold:.6});$$('[data-count]').forEach(function(el){co.observe(el)})}
+// appliance picker fills in the quote form
+$$('[data-pick]').forEach(function(b){b.addEventListener('click',function(){$('#appliance').value=b.dataset.pick;$('#contact').scrollIntoView();setTimeout(function(){$('#name').focus({preventScroll:true})},still?0:700)})});
+// reviews move on their own until the visitor hovers, focuses, touches or presses pause
+var paused=still,held=false,sec=$('#reviews'),pb=$('#pause');
+function label(){pb.textContent=paused?'▶':'❚❚';pb.setAttribute('aria-label',paused?'Play reviews':'Pause reviews')}label();
+pb.addEventListener('click',function(){paused=!paused;label()});
+['mouseenter','focusin','touchstart'].forEach(function(n){sec.addEventListener(n,function(){held=true},{passive:true})});
+['mouseleave','focusout','touchend'].forEach(function(n){sec.addEventListener(n,function(){held=false},{passive:true})});
+setInterval(function(){if(!paused&&!held&&!document.hidden)$('[data-dir="1"]').click()},5000);
+
+var form=$('#quote'), status=$('#status'), date=$('#date');
+var t=new Date(); date.min=new Date(t-t.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+var rules={name:function(v){return v.length>1?'':'Please enter your name.'},
+ phone:function(v){var d=v.replace(/\D/g,'');return /^1?\d{10}$/.test(d)?'':'Enter a 10-digit phone number.'},
+ email:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)?'':'Enter a valid email address.'},
+ appliance:function(v){return v?'':'Choose an appliance.'},
+ problem:function(v){return v.length>9?'':'Tell us a little more (at least 10 characters).'},
+ date:function(v){if(!v)return '';if(v<date.min)return 'Choose today or a later date.';return new Date(v+'T12:00').getDay()===0?'We are closed Sundays. Pick another day.':''}};
+function check(n){var f=form.elements[n],m=rules[n](f.value.trim());f.setAttribute('aria-invalid',!!m);document.getElementById(n+'-err').textContent=m;return !m}
+Object.keys(rules).forEach(function(n){var f=form.elements[n];f.addEventListener('blur',function(){if(f.value)check(n)});f.addEventListener('input',function(){if(f.getAttribute('aria-invalid')==='true')check(n)})});
+function say(text,link,label){status.textContent=text+' ';if(link){var a=document.createElement('a');a.href=link;a.textContent=label;status.appendChild(a)}}
+form.addEventListener('submit',function(e){
+  e.preventDefault(); say('');
+  var bad=Object.keys(rules).filter(function(n){return !check(n)});
+  if(bad.length){form.elements[bad[0]].focus();return}
+  if(form.elements.company.value)return;
+  var data=new FormData(form); data.delete('company');
+  var body=[];data.forEach(function(v,k){body.push(k+': '+v)});
+  var mail='mailto:'+EMAIL+'?subject='+encodeURIComponent('Repair quote request')+'&body='+encodeURIComponent(body.join('\n'));
+  if(!FORM_ENDPOINT){say('Your request has NOT been sent yet. Send it from your email app, or call (416) 276-7900.',mail,'Open email draft');return}
+  var btn=form.querySelector('[type=submit]');btn.disabled=true;say('Sending…');
+  fetch(FORM_ENDPOINT,{method:'POST',body:data,headers:{Accept:'application/json'}})
+   .then(function(r){if(!r.ok)throw 0;form.reset();say('Thank you. Your request was sent. For anything urgent, call (416) 276-7900.')})
+   .catch(function(){say('We could not send your request. Please call (416) 276-7900 or',mail,'email it instead.')})
+   .then(function(){btn.disabled=false});
+});
+})();
+</script>
+</body></html>
